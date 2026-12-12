@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.kasinathmanojkumar_cpu.twa",
+      "sha256_cert_fingerprints": [
+        "8E:0D:CA:77:DA:1E:70:61:46:DC:48:EC:CF:A1:FE:53:81:21:2C:D8:2D:0D:CE:26:BB:E6:2E:19:48:95:22:D2"
+      ]
+    }
+  }
+]
